@@ -30,4 +30,4 @@
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/izanlopez)
+[![LinkedIn](https://www.linkedin.com/in/izan-lopez-ai6b946368/)
