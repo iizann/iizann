@@ -1,7 +1,7 @@
 # 👋 Hola, soy Izan Lopez
 
 🎓 Técnico en Sistemas Microinformáticos y Redes (SMR)  
-📚 Próximamente cursando Desarrollo de Aplicaciones Multiplataforma (DAM)  
+📚 Cursando Desarrollo de Aplicaciones Multiplataforma (DAM)  
 📍 Madrid, España  
 
 ---
