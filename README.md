@@ -139,7 +139,7 @@ Proyecto personal para mostrar mis conocimientos, trabajos y evolución en el de
   <a href="https://www.linkedin.com/in/izan-lopez-ai6b946368/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil%20profesional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/iizann" target="_blank">
+  <a href="https://iizann.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Mi%20perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
